@@ -1,8 +1,9 @@
 ## Hi there 👋
 I'm a CompSci student @ Gdansk University of Technology.
 
--  Past C++ SWE Intern @ Axis
--  Upcoming Cyber SRE AI Intern @ HSBC
+-  2025 C++ SWE Intern @ Axis
+-  2026 Cyber SRE AI Intern @ HSBC
+-  Current AI Frameworks Engineering Intern @ Intel
 <!--
 **zbrzeczek/zbrzeczek** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
